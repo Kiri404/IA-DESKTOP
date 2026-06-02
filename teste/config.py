@@ -1,0 +1,1 @@
+API_KEY = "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"
